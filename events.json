@@ -1,32 +1,6 @@
 [
   {
     "source": "Meetup",
-    "title": "AI for Developers: Productivity, Building, and Dev Setup",
-    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/316847250/",
-    "location": "Online",
-    "dates": "Nov 28, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-11-28 10:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The Ubuntu TechHive North America",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Give Claude Your Playbook: An AI Assistant Trained on Your Business [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317273680/",
-    "location": "Online",
-    "dates": "Dec 01, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-12-01 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The AI Briefing Room",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
     "title": "Claude Cowork: What AI Agent Skills Are + How to Customize Them",
     "url": "https://www.meetup.com/above-the-model/events/316684583/",
     "location": "Online",
@@ -53,15 +27,15 @@
   },
   {
     "source": "Meetup",
-    "title": "AI in Cyber Pathway: Where AI Fits in Your Security Career",
-    "url": "https://www.meetup.com/cover6community/events/317487495/",
+    "title": "TechConnect: Global Virtual Job & Networking Event for Data, AI, and Tech Pros",
+    "url": "https://www.meetup.com/ac-dfw/events/317402586/",
     "location": "Online",
-    "dates": "Dec 02, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-02 18:00:00",
+    "dates": "Dec 02, 2026 \u00b7 4:00 PM",
+    "sort_date": "2026-12-02 16:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Cover6 Community",
+    "organization": "Analytics.Club Dallas",
     "curated": false
   },
   {
@@ -88,19 +62,6 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Building AI Skills with Kobo",
-    "url": "https://www.meetup.com/technology-ai/events/317534430/",
-    "location": "Online",
-    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-03 19:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "technology.ai",
     "curated": false
   },
   {
@@ -222,6 +183,19 @@
   },
   {
     "source": "Luma",
+    "title": "LangChain Presents: Engineering Persistent Agents",
+    "url": "https://lu.ma/213ppkvj",
+    "location": "San Francisco, CA",
+    "dates": "Dec 08, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-09 02:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "LangChain Events",
+    "curated": false
+  },
+  {
+    "source": "Luma",
     "title": "Hardware Pitch Night @ Studio 45",
     "url": "https://lu.ma/a18ttyex",
     "location": "San Francisco, CA",
@@ -270,6 +244,19 @@
     "themes": [],
     "prize": "",
     "organization": "Theory Ventures",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Geeks&&Tech Tuesdays",
+    "url": "https://www.meetup.com/meetup-group-umecjcqo/events/317290287/",
+    "location": "San Antonio, TX",
+    "dates": "Dec 15, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-15 09:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Geeks&& Community",
     "curated": false
   },
   {
