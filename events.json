@@ -1,6 +1,19 @@
 [
   {
     "source": "Meetup",
+    "title": "Can an LLM Hack Java4Shell? A Live AI Pentest with ARTEX",
+    "url": "https://www.meetup.com/stl-cyber-meetup/events/317613604/",
+    "location": "Online",
+    "dates": "Nov 29, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-11-29 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "STL CYBER Meetup",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
     "title": "Claude Cowork: What AI Agent Skills Are + How to Customize Them",
     "url": "https://www.meetup.com/above-the-model/events/316684583/",
     "location": "Online",
@@ -23,19 +36,6 @@
     "themes": [],
     "prize": "",
     "organization": "VibeFlow Events",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "TechConnect: Global Virtual Job & Networking Event for Data, AI, and Tech Pros",
-    "url": "https://www.meetup.com/ac-dfw/events/317402586/",
-    "location": "Online",
-    "dates": "Dec 02, 2026 \u00b7 4:00 PM",
-    "sort_date": "2026-12-02 16:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Analytics.Club Dallas",
     "curated": false
   },
   {
@@ -130,16 +130,33 @@
     "curated": false
   },
   {
-    "source": "Luma",
-    "title": "Sapiens: A hackathon for human intelligence",
-    "url": "https://lu.ma/utnutt5f",
-    "location": "San Francisco, CA",
-    "dates": "Dec 05, 2026 \u00b7 9:00 AM",
-    "sort_date": "2026-12-05 17:00:00",
+    "source": "Meetup",
+    "title": "Intro to Databases for AI (Relational, NoSQL, Vector)",
+    "url": "https://www.meetup.com/eli-the-computer-guy/events/317607032/",
+    "location": "Online",
+    "dates": "Dec 04, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-04 15:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The 529 Club",
+    "organization": "Eli the Computer Guy",
+    "curated": false
+  },
+  {
+    "source": "Devpost",
+    "title": "Sapiens: A hackathon for human intelligence",
+    "url": "https://sapiens-hackathon.devpost.com/",
+    "location": "Entrepreneurs First",
+    "dates": "Dec 05, 2026",
+    "sort_date": "2026-12-05 00:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Machine Learning/AI"
+    ],
+    "prize": "$0",
+    "organization": "Entrepreneurs First & 529 Labs",
     "curated": false
   },
   {
@@ -244,19 +261,6 @@
     "themes": [],
     "prize": "",
     "organization": "Theory Ventures",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Geeks&&Tech Tuesdays",
-    "url": "https://www.meetup.com/meetup-group-umecjcqo/events/317290287/",
-    "location": "San Antonio, TX",
-    "dates": "Dec 15, 2026 \u00b7 9:00 AM",
-    "sort_date": "2026-12-15 09:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Geeks&& Community",
     "curated": false
   },
   {
