@@ -1,19 +1,6 @@
 [
   {
     "source": "Meetup",
-    "title": "Can an LLM Hack Java4Shell? A Live AI Pentest with ARTEX",
-    "url": "https://www.meetup.com/stl-cyber-meetup/events/317613604/",
-    "location": "Online",
-    "dates": "Nov 29, 2026 \u00b7 5:00 PM",
-    "sort_date": "2026-11-29 17:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "STL CYBER Meetup",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
     "title": "Claude Cowork: What AI Agent Skills Are + How to Customize Them",
     "url": "https://www.meetup.com/above-the-model/events/316684583/",
     "location": "Online",
@@ -170,6 +157,19 @@
     "themes": [],
     "prize": "",
     "organization": "Claude Community Events",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "Nobody Reads Your LinkedIn (Yet): LinkedIn for Founders",
+    "url": "https://lu.ma/ntgpemve",
+    "location": "San Francisco, CA",
+    "dates": "Dec 07, 2026 \u00b7 5:30 PM",
+    "sort_date": "2026-12-08 01:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "VibeFlow Events",
     "curated": false
   },
   {
