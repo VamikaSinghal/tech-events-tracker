@@ -1,19 +1,6 @@
 [
   {
     "source": "Luma",
-    "title": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
-    "url": "https://lu.ma/claude-9us2",
-    "location": "San Francisco, CA",
-    "dates": "Dec 05, 2026 \u00b7 4:30 PM",
-    "sort_date": "2026-12-06 00:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Claude Community Events",
-    "curated": false
-  },
-  {
-    "source": "Luma",
     "title": "Nobody Reads Your LinkedIn (Yet): LinkedIn for Founders",
     "url": "https://lu.ma/ntgpemve",
     "location": "San Francisco, CA",
@@ -53,15 +40,15 @@
   },
   {
     "source": "Meetup",
-    "title": "Building with AI: Elastic \u00d7 AI Security Engineers",
-    "url": "https://www.meetup.com/elastic-chicago-user-group/events/317209153/",
-    "location": "Chicago, IL",
-    "dates": "Dec 08, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-08 18:00:00",
+    "title": "FinTech AI Tuesday with Krishna Yarlagadda: Procurement-Ready AI",
+    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639182/",
+    "location": "Online",
+    "dates": "Dec 08, 2026 \u00b7 10:30 AM",
+    "sort_date": "2026-12-08 10:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Elastic Chicago User Group",
+    "organization": "AI 2030: Responsible Artificial Intelligence for All",
     "curated": false
   },
   {
@@ -104,19 +91,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "The AI Productivity Paradox | 8th Chicago Meetup",
-    "url": "https://www.meetup.com/the-test-tribe-chicago/events/317581498/",
-    "location": "Chicago, IL",
-    "dates": "Dec 09, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-09 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The Test Tribe Chicago",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "Anthropic x Sim Hackathon",
     "url": "https://lu.ma/wkbxlawk",
@@ -140,6 +114,19 @@
     "themes": [],
     "prize": "",
     "organization": "Studio 45 - informal spaces SF",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "Dinner & Demo Night - Physical AI",
+    "url": "https://lu.ma/k17yeg7d",
+    "location": "San Jose, CA",
+    "dates": "Dec 09, 2026 \u00b7 6:30 PM",
+    "sort_date": "2026-12-10 02:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "South Bay Robotics",
     "curated": false
   },
   {
@@ -234,6 +221,45 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "AI Safety Monday: From Demo to Deployment \u2014 Passing the AI Risk Review",
+    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639186/",
+    "location": "Online",
+    "dates": "Dec 14, 2026 \u00b7 10:30 AM",
+    "sort_date": "2026-12-14 10:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI 2030: Responsible Artificial Intelligence for All",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Doing More with Limited Resources: Prioritizing Public Sector AI Projects",
+    "url": "https://www.meetup.com/texas-information-technology-meetup-group/events/317671608/",
+    "location": "Online",
+    "dates": "Dec 14, 2026 \u00b7 11:00 AM",
+    "sort_date": "2026-12-14 11:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Texas Information Technology Meetup Group",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Geeks&&Tech Tuesdays",
+    "url": "https://www.meetup.com/meetup-group-umecjcqo/events/317290287/",
+    "location": "San Antonio, TX",
+    "dates": "Dec 15, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-15 09:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Geeks&& Community",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026",
     "url": "https://lu.ma/iqahb2ev",
@@ -247,19 +273,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Chicago AI Collective: AI Strategy & Happy Hour",
-    "url": "https://www.meetup.com/chicago-networking-ai-strategy-for-business-leaders/events/317291959/",
-    "location": "Chicago, IL",
-    "dates": "Dec 17, 2026 \u00b7 5:30 PM",
-    "sort_date": "2026-12-17 17:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago AI Collective for Business Strategy & Human Connect",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "AI + DevTool Buyer Pitch Teardown @ Auth0",
     "url": "https://lu.ma/h41nzd81",
@@ -270,19 +283,6 @@
     "themes": [],
     "prize": "",
     "organization": "Auth0 Events - San Francisco",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
-    "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Office Hours",
     "curated": false
   },
   {
@@ -326,22 +326,6 @@
     "themes": [],
     "prize": "",
     "organization": "Postman Developer Events",
-    "curated": false
-  },
-  {
-    "source": "Devpost",
-    "title": "Sapiens: A hackathon for human intelligence",
-    "url": "https://sapiens-hackathon.devpost.com/",
-    "location": "Entrepreneurs First",
-    "dates": "Dec 05, 2026",
-    "sort_date": "2026-12-05 00:00:00",
-    "state": "open",
-    "themes": [
-      "Education",
-      "Machine Learning/AI"
-    ],
-    "prize": "$1,000",
-    "organization": "Entrepreneurs First & 529 Labs",
     "curated": false
   }
 ]
