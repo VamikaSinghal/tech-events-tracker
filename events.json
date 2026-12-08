@@ -1,80 +1,28 @@
 [
   {
     "source": "Meetup",
-    "title": "Copilot, Microsoft 365 & Power Platform product updates call",
-    "url": "https://www.meetup.com/global-microsoft-365-dev-meetup/events/317702525/",
+    "title": "Can AI Help Us Break the Cycle of Poverty?",
+    "url": "https://www.meetup.com/ai-for-a-better-world-postpossible/events/317547219/",
     "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 8:00 AM",
-    "sort_date": "2026-12-08 08:00:00",
+    "dates": "Dec 08, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-08 19:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Global Copilot, Microsoft 365 & Power Platform Meetup",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI for Sales - Put AI to Work in Your Everyday Selling",
-    "url": "https://www.meetup.com/ac-yvr/events/317611097/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 9:00 AM",
-    "sort_date": "2026-12-08 09:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Analytics.Club Vancouver",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Microsoft AI for Healthcare Masterclass",
-    "url": "https://www.meetup.com/texas-information-technology-meetup-group/events/317147170/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 11:00 AM",
-    "sort_date": "2026-12-08 11:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Texas Information Technology Meetup Group",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI Book Club: Reinforcement Learning from Human Feedback (RLHF)",
-    "url": "https://www.meetup.com/ai-builders-and-learners-sf/events/316685013/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 1:00 PM",
-    "sort_date": "2026-12-08 13:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Builders and Learners SF",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Coding Club",
-    "url": "https://www.meetup.com/westside-coding-club/events/317647291/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-08 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Westside Coding Club",
+    "organization": "AI For A Better World - PostPossible",
     "curated": false
   },
   {
     "source": "Luma",
-    "title": "Canva Demo Day",
-    "url": "https://lu.ma/usecorgi-we7t",
+    "title": "Resting Pitch Face | Women Building the Future of AI \ud83d\ude80",
+    "url": "https://lu.ma/4ck9r72g",
     "location": "San Francisco, CA",
-    "dates": "Dec 08, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-08 23:00:00",
+    "dates": "Dec 08, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-09 01:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Corgi",
+    "organization": "Generationship",
     "curated": false
   },
   {
@@ -140,6 +88,19 @@
     "themes": [],
     "prize": "",
     "organization": "South Bay Robotics",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Win Back 10 Hours Before the New Year: AI for Busy Owners [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707299/",
+    "location": "Online",
+    "dates": "Dec 10, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-10 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Briefing Room",
     "curated": false
   },
   {
@@ -247,19 +208,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Doing More with Limited Resources: Prioritizing Public Sector AI Projects",
-    "url": "https://www.meetup.com/texas-information-technology-meetup-group/events/317671608/",
-    "location": "Online",
-    "dates": "Dec 14, 2026 \u00b7 11:00 AM",
-    "sort_date": "2026-12-14 11:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Texas Information Technology Meetup Group",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026",
     "url": "https://lu.ma/iqahb2ev",
@@ -283,6 +231,19 @@
     "themes": [],
     "prize": "",
     "organization": "Auth0 Events - San Francisco",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Let's talk AI",
+    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+    "location": "Online",
+    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
+    "sort_date": "2026-12-19 14:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Office Hours",
     "curated": false
   },
   {
