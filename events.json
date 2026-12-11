@@ -1,67 +1,38 @@
 [
   {
-    "source": "Meetup",
-    "title": "Healthcare AI Thursday: From Pilot to Practice",
-    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639184/",
-    "location": "Online",
-    "dates": "Dec 10, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-10 10:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI 2030: Responsible Artificial Intelligence for All",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Agentic AI x RL: Research Talk and Demo Night",
-    "url": "https://lu.ma/openst-rt3s",
-    "location": "Stanford, CA",
-    "dates": "Dec 10, 2026 \u00b7 4:30 PM",
-    "sort_date": "2026-12-11 00:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "OpenStages",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Physical AI Meet-up: Deployed",
-    "url": "https://lu.ma/zkdhrj8m",
-    "location": "Oakland, CA",
-    "dates": "Dec 10, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-11 02:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Personal",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "140th SF Hardware Meetup | Holiday Party @ Studio 45",
-    "url": "https://lu.ma/tggaz0h9",
+    "source": "Eventbrite",
+    "title": "STARTUP FUNDRAISING STRATEGY SESSION 2026",
+    "url": "https://www.eventbrite.com/e/startup-fundraising-strategy-session-2026-tickets-1981610200453",
     "location": "San Francisco, CA",
-    "dates": "Dec 10, 2026 \u00b7 6:30 PM",
-    "sort_date": "2026-12-11 02:30:00",
+    "dates": "Dec 11, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-11 12:00:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event",
+      "Startup"
+    ],
     "prize": "",
-    "organization": "SF Hardware Meetup",
+    "organization": "",
     "curated": false
   },
   {
-    "source": "Luma",
-    "title": "Two Talks at Bay Area Swift \u2014 Swift Automation & AI for the App Store in Bitrig",
-    "url": "https://lu.ma/xga430jj",
+    "source": "Eventbrite",
+    "title": "Ai, B2B, SaaS Founders \u300cThe Mixer\u300d",
+    "url": "https://www.eventbrite.com/e/ai-b2b-saas-founders-the-mixer-tickets-1991918757625",
     "location": "San Francisco, CA",
-    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-11 03:00:00",
+    "dates": "Dec 11, 2026 \u00b7 4:00 PM",
+    "sort_date": "2026-12-11 16:00:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Social"
+    ],
     "prize": "",
-    "organization": "SF Swift Language User Group (SLUG) x CocoaHeads",
+    "organization": "",
     "curated": false
   },
   {
@@ -118,28 +89,159 @@
   },
   {
     "source": "Meetup",
-    "title": "AI Safety Monday: From Demo to Deployment \u2014 Passing the AI Risk Review",
-    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639186/",
-    "location": "Online",
-    "dates": "Dec 14, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-14 10:30:00",
+    "title": "NoVA Hackers December Meeting",
+    "url": "https://www.meetup.com/nova-hackers/events/316970127/",
+    "location": "Reston, VA",
+    "dates": "Dec 14, 2026 \u00b7 6:30 PM",
+    "sort_date": "2026-12-14 18:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI 2030: Responsible Artificial Intelligence for All",
+    "organization": "NoVA Hackers",
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "\ud83e\udddc\u200d\u2640\ufe0f AICHR | AI From the Ground Up, Talk 1: LLM Foundations (Online)",
-    "url": "https://www.meetup.com/aicollectivehr/events/317591470/",
-    "location": "Online",
-    "dates": "Dec 15, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-15 14:00:00",
+    "source": "Eventbrite",
+    "title": "SF Women in Business & Tech Networking Event",
+    "url": "https://www.eventbrite.com/e/sf-women-in-business-tech-networking-event-tickets-2004429489561",
+    "location": "San Francisco, CA",
+    "dates": "Dec 14, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-14 19:00:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
     "prize": "",
-    "organization": "\ud83e\udddc\u200d\u2640\ufe0f The AI Collective Hampton Roads",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF Women in Tech: Founders & Professionals Networking Night",
+    "url": "https://www.eventbrite.com/e/sf-women-in-tech-founders-professionals-networking-night-tickets-2004431193658",
+    "location": "San Francisco, CA",
+    "dates": "Dec 14, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-14 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Women in AI, Tech & Digital Innovation Networking SF",
+    "url": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-sf-tickets-2004431766371",
+    "location": "San Francisco, CA",
+    "dates": "Dec 14, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-14 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF Future Tech: Startups & Digital Innovation Networking Mixer",
+    "url": "https://www.eventbrite.com/e/sf-future-tech-startups-digital-innovation-networking-mixer-tickets-2004513539958",
+    "location": "San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-15 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF Tech Startups Networking & Elevator Pitches Event",
+    "url": "https://www.eventbrite.com/e/sf-tech-startups-networking-elevator-pitches-event-tickets-2004513403550",
+    "location": "San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-15 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF Tech Startups, Investors, Experts Networking & Pitch Event",
+    "url": "https://www.eventbrite.com/e/sf-tech-startups-investors-experts-networking-pitch-event-tickets-2004583151167",
+    "location": "San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-15 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech Founders & Digital Innovation Networking & Pitch SF",
+    "url": "https://www.eventbrite.com/e/tech-founders-digital-innovation-networking-pitch-sf-tickets-2004513677369",
+    "location": "San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-15 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech Startups, Investors, Professionals Pitch & Networking SF",
+    "url": "https://www.eventbrite.com/e/tech-startups-investors-professionals-pitch-networking-sf-tickets-2004583290584",
+    "location": "San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-15 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   },
   {
@@ -156,6 +258,150 @@
     "curated": false
   },
   {
+    "source": "Eventbrite",
+    "title": "Certified DeFi Associate | San Francisco",
+    "url": "https://www.eventbrite.com/e/certified-defi-associate-san-francisco-tickets-1968878552752",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-16 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Blockchain"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Metaverse & Virtual Real Estate Masterclass | San Francisco",
+    "url": "https://www.eventbrite.com/e/metaverse-virtual-real-estate-masterclass-san-francisco-tickets-1968921891379",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-16 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Blockchain"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI Tech & Startup Night \u2014 San Francisco",
+    "url": "https://www.eventbrite.com/e/ai-tech-startup-night-san-francisco-tickets-2005443661978",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-16 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Investor Connect: Pitch & Networking \u2014 San Francisco",
+    "url": "https://www.eventbrite.com/e/investor-connect-pitch-networking-san-francisco-tickets-2005443662981",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-16 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI & Tech Networking Event in San Francisco by Startup Valley",
+    "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-san-francisco-by-startup-valley-tickets-2003761688149",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-16 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Investing"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Investor Connect: Pitch & Deal Flow Night | San Francisco",
+    "url": "https://www.eventbrite.com/e/investor-connect-pitch-deal-flow-night-san-francisco-tickets-2004493497009",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-16 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Investment",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup & Business Networking in San Francisco",
+    "url": "https://www.eventbrite.com/e/startup-business-networking-in-san-francisco-tickets-2004493504030",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-16 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech & Business Networking San Francisco",
+    "url": "https://www.eventbrite.com/e/tech-business-networking-san-francisco-tickets-2002548549619",
+    "location": "San Francisco, CA",
+    "dates": "Dec 16, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-16 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Tech"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Products Done. Where's Revenue? (GTM 101 Workshop for Founders)",
     "url": "https://lu.ma/a6132z5n",
@@ -166,6 +412,32 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Build an AI Agent (from Scratch)",
+    "url": "https://www.meetup.com/herndon-ai-learning-group/events/317756613/",
+    "location": "Fairfax, VA",
+    "dates": "Dec 17, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-17 19:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Herndon AI Learning Group",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "GAME NIGHT! Holiday Celebration | AI GROWTH CIRCLE @7PM EST",
+    "url": "https://www.meetup.com/ai-growth-circle/events/316589257/",
+    "location": "Online",
+    "dates": "Dec 17, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-17 19:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Growth Circle",
     "curated": false
   },
   {
@@ -192,6 +464,402 @@
     "themes": [],
     "prize": "",
     "organization": "AI Office Hours",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI Pre-Mortem Night: Stress-Test Your Q1 Workflow | San Francisco",
+    "url": "https://www.eventbrite.com/e/ai-pre-mortem-night-stress-test-your-q1-workflow-san-francisco-tickets-2005674210555",
+    "location": "San Francisco, CA",
+    "dates": "Dec 19, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-19 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Stress"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "GENE FARRIS (House & Tech House) at MadaRae San Francisco",
+    "url": "https://www.eventbrite.com/e/gene-farris-house-tech-house-at-madarae-san-francisco-tickets-2005322085339",
+    "location": "San Francisco, CA",
+    "dates": "Dec 19, 2026 \u00b7 9:00 PM",
+    "sort_date": "2026-12-19 21:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Dance",
+      "Performing & Visual Arts",
+      "Concert or Performance",
+      "Free"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Certified Blockchain Associate | San Francisco",
+    "url": "https://www.eventbrite.com/e/certified-blockchain-associate-san-francisco-tickets-1968898125294",
+    "location": "San Francisco, CA",
+    "dates": "Dec 23, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-23 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Blockchain"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Certified Crypto Associate | San Francisco",
+    "url": "https://www.eventbrite.com/e/certified-crypto-associate-san-francisco-tickets-1968879924856",
+    "location": "San Francisco, CA",
+    "dates": "Dec 23, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-23 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Blockchain"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Networking San Francisco: Founders, Investors & Talent Mixer",
+    "url": "https://www.eventbrite.com/e/startup-networking-san-francisco-founders-investors-talent-mixer-tickets-2004491996521",
+    "location": "San Francisco, CA",
+    "dates": "Dec 23, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-23 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Tech & AI Networking in San Francisco",
+    "url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-san-francisco-tickets-2004494257283",
+    "location": "San Francisco, CA",
+    "dates": "Dec 23, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-23 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Blockchain and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-sf-tickets-2002466489174",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Engineering and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-sf-tickets-2002466503216",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Fashion and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/fashion-and-business-networking-elevating-your-potential-sf-tickets-2002466506225",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Finance and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/finance-and-business-networking-elevating-your-potential-sf-tickets-2002466523276",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Healthcare and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/healthcare-and-business-networking-elevating-your-potential-sf-tickets-2002466525282",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Media and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/media-and-business-networking-elevating-your-potential-sf-tickets-2002466495192",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Non-Profits and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/non-profits-and-business-networking-elevating-your-potential-sf-tickets-2002466498201",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech and Business Networking | Elevating Your Potential - SF",
+    "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-sf-tickets-2002466513246",
+    "location": "San Francisco, CA",
+    "dates": "Dec 30, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-30 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Decrypting DeSci (Decentralized Science) | San Francisco",
+    "url": "https://www.eventbrite.com/e/decrypting-desci-decentralized-science-san-francisco-tickets-1647866486019",
+    "location": "San Francisco, CA",
+    "dates": "Jan 06, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-01-06 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Technology"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI & Tech Networking Event in San Francisco by Ascent Valley",
+    "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-san-francisco-by-ascent-valley-tickets-2004503185989",
+    "location": "San Francisco, CA",
+    "dates": "Jan 06, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-06 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech Networking Event by Startup Valley in San Francisco",
+    "url": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-san-francisco-tickets-2002609648367",
+    "location": "San Francisco, CA",
+    "dates": "Jan 06, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-06 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Marketing"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "San Francisco AI, Tech & Finance Networking Event",
+    "url": "https://www.eventbrite.ca/e/san-francisco-ai-tech-finance-networking-event-tickets-2003964927042",
+    "location": "San Francisco, CA",
+    "dates": "Jan 07, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-07 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Job"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Integrating Blockchain and AI (Artificial Intelligence) | San Francisco",
+    "url": "https://www.eventbrite.com/e/integrating-blockchain-and-ai-artificial-intelligence-san-francisco-tickets-1968905896538",
+    "location": "San Francisco, CA",
+    "dates": "Jan 13, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-01-13 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Ai"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Unravelling NFTs (Non Fungible Tokens)| San Francisco",
+    "url": "https://www.eventbrite.com/e/unravelling-nfts-non-fungible-tokens-san-francisco-tickets-1968312438489",
+    "location": "San Francisco, CA",
+    "dates": "Jan 13, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-01-13 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Blockchain"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Present to Medtech/BioTech/Deeptech/AI CVC's/VC's/ANGELS @SF Permit Center",
+    "url": "https://www.eventbrite.com/e/present-to-medtechbiotechdeeptechai-cvcsvcsangels-sf-permit-center-tickets-2005274385668",
+    "location": "San Francisco, CA",
+    "dates": "Jan 13, 2027 \u00b7 10:30 AM",
+    "sort_date": "2027-01-13 10:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "innovation_ecosystem"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Go Tech Yourself",
+    "url": "https://www.eventbrite.com/e/go-tech-yourself-tickets-1993366463753",
+    "location": "San Francisco, CA",
+    "dates": "Jan 14, 2027 \u00b7 8:00 PM",
+    "sort_date": "2027-01-14 20:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Comedy",
+      "Film, Media & Entertainment",
+      "Concert or Performance",
+      "Comedy"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   },
   {
@@ -225,6 +893,150 @@
     "curated": false
   },
   {
+    "source": "Eventbrite",
+    "title": "HealthTech, AI & Medical Innovation Networking SF",
+    "url": "https://www.eventbrite.com/e/healthtech-ai-medical-innovation-networking-sf-tickets-2005864840735",
+    "location": "San Francisco, CA",
+    "dates": "Jan 25, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-25 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF HealthTech, MedTech Networking & Pitch Event",
+    "url": "https://www.eventbrite.com/e/sf-healthtech-medtech-networking-pitch-event-tickets-2005772705155",
+    "location": "San Francisco, CA",
+    "dates": "Jan 25, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-25 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Health"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF MedTech, HealthTech & Healthcare Industry Networking",
+    "url": "https://www.eventbrite.com/e/sf-medtech-healthtech-healthcare-industry-networking-tickets-2005864342244",
+    "location": "San Francisco, CA",
+    "dates": "Jan 25, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-25 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Health"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Women in Tech - AI - SF Employer Ticket",
+    "url": "https://www.eventbrite.com/e/women-in-tech-ai-sf-employer-ticket-tickets-1975344570786",
+    "location": "San Francisco, CA",
+    "dates": "Jan 26, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-26 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Career",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Recruiting"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Women in Tech SF 2026",
+    "url": "https://www.eventbrite.com/e/women-in-tech-sf-2026-tickets-1993024334435",
+    "location": "San Francisco, CA",
+    "dates": "Jan 26, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-26 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking",
+      "Diversity"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Women in Tech SV/SF - AI - OutGeekWomen",
+    "url": "https://www.eventbrite.com/e/women-in-tech-svsf-ai-outgeekwomen-tickets-1301614537119",
+    "location": "San Francisco, CA",
+    "dates": "Jan 26, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-26 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking",
+      "Diversity"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF Startup & Tech Mixer 2027",
+    "url": "https://www.eventbrite.com/e/sf-startup-tech-mixer-2027-tickets-2003680088081",
+    "location": "San Francisco, CA",
+    "dates": "Jan 28, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-28 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Women in Tech SF 2027",
+    "url": "https://www.eventbrite.com/e/women-in-tech-sf-2027-tickets-2003680049967",
+    "location": "San Francisco, CA",
+    "dates": "Jan 28, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-28 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Agents & APIs Hackathon - Postman x Anthropic",
     "url": "https://lu.ma/anthropic-postman-SF-hackathon",
@@ -235,6 +1047,78 @@
     "themes": [],
     "prize": "",
     "organization": "Postman Developer Events",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF AI & Tech Industry Professionals Networking Event",
+    "url": "https://www.eventbrite.com/e/sf-ai-tech-industry-professionals-networking-event-tickets-2006117507468",
+    "location": "San Francisco, CA",
+    "dates": "Feb 01, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-02-01 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "SF Tech, AI & Digital Innovation Networking Event",
+    "url": "https://www.eventbrite.com/e/sf-tech-ai-digital-innovation-networking-event-tickets-2006119633828",
+    "location": "San Francisco, CA",
+    "dates": "Feb 01, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-02-01 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "San Fran's Largest Tech Startup, Business & Entrepreneur Networking Soiree",
+    "url": "https://www.eventbrite.com/e/san-frans-largest-tech-startup-business-entrepreneur-networking-soiree-tickets-2003994048144",
+    "location": "San Francisco, CA",
+    "dates": "Feb 15, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-02-15 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "TECHSPO Silicon Valley & San Francisco 2027 Tech Expo (AI ~ SaaS ~ MarTech)",
+    "url": "https://www.eventbrite.com/e/techspo-silicon-valley-san-francisco-2027-tech-expo-ai-saas-martech-tickets-1995176858693",
+    "location": "San Francisco, CA",
+    "dates": "Jun 24, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-06-24 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Sales & Marketing",
+      "Business & Professional",
+      "Tradeshow, Consumer Show, or Expo",
+      "Marketing"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   }
 ]
