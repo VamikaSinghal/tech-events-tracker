@@ -1,5 +1,31 @@
 [
   {
+    "source": "Meetup",
+    "title": "Agentic AI Hackathon 2.0 - SF",
+    "url": "https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746292/",
+    "location": "San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-15 09:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Security Engineers - San Francisco, CA",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Scaling Agentic AI in Drug Discovery",
+    "url": "https://www.meetup.com/baybifx/events/317528641/",
+    "location": "South San Francisco, CA",
+    "dates": "Dec 15, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-15 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Bay Area Bioinformatics Forum",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026",
     "url": "https://lu.ma/iqahb2ev",
@@ -52,19 +78,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Chicago AI Collective: AI Strategy & Happy Hour",
-    "url": "https://www.meetup.com/chicago-networking-ai-strategy-for-business-leaders/events/317291959/",
-    "location": "Chicago, IL",
-    "dates": "Dec 17, 2026 \u00b7 5:30 PM",
-    "sort_date": "2026-12-17 17:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago AI Collective for Business Strategy & Human Connect",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "AI Evals: wine and cheese",
     "url": "https://lu.ma/8uwvd7bb",
@@ -104,19 +117,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Womxn In Tech: Holiday Party!",
-    "url": "https://www.meetup.com/womandevelopers/events/317727762/",
-    "location": "Chicago, IL",
-    "dates": "Dec 18, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-18 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago Women Developers",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "Founders Gingerbread Competition",
     "url": "https://lu.ma/rpiji4aq",
@@ -131,28 +131,15 @@
   },
   {
     "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
-    "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
+    "title": "Founders Running Club :: Easy 5-10km Run + Talks",
+    "url": "https://www.meetup.com/founders-running-club/events/317631674/",
+    "location": "San Francisco, CA",
+    "dates": "Dec 19, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-19 09:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Office Hours",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Beyond the Prompt: Harness and Loop Engineering for Coding Agents",
-    "url": "https://www.meetup.com/chicago-tech-exchange/events/317387941/",
-    "location": "Chicago, IL",
-    "dates": "Jan 07, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-07 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago Tech Exchange",
+    "organization": "Founders Running Club :: San Francisco",
     "curated": false
   },
   {
@@ -166,6 +153,19 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "AI x Bio Reception @ JPM",
+    "url": "https://lu.ma/xg484rl4",
+    "location": "San Francisco, CA",
+    "dates": "Jan 13, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-14 01:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Gradient",
     "curated": false
   },
   {
@@ -200,7 +200,7 @@
   },
   {
     "source": "Luma",
-    "title": "Agents & APIs Hackathon - Postman x Claude",
+    "title": "Agents & APIs Hackathon SF - Postman x Claude",
     "url": "https://lu.ma/anthropic-postman-SF-hackathon",
     "location": "San Francisco, CA",
     "dates": "Jan 29, 2027 \u00b7 9:30 AM",
