@@ -1,31 +1,5 @@
 [
   {
-    "source": "Meetup",
-    "title": "Build a Better AI Homelab with Flyte",
-    "url": "https://www.meetup.com/ai-builders-and-learners-sf/events/317318592/",
-    "location": "Online",
-    "dates": "Dec 16, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-12-16 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Builders and Learners SF",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "From Microsoft Copilot License to Business Impact: Closing the AI Adoption Gap",
-    "url": "https://www.meetup.com/data-ai-and-app-development-meetup/events/317396585/",
-    "location": "Online",
-    "dates": "Dec 16, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-12-16 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Data & AI and App Development Meetup",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "Products Done. Where's Revenue? (GTM 101 Workshop for Founders)",
     "url": "https://lu.ma/a6132z5n",
@@ -101,6 +75,32 @@
     "themes": [],
     "prize": "",
     "organization": "AI Office Hours",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics",
+    "url": "https://lu.ma/mission-915y",
+    "location": "San Francisco, CA",
+    "dates": "Dec 21, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 02:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Mission Robotics",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI",
+    "url": "https://www.meetup.com/texas-information-technology-meetup-group/events/317747592/",
+    "location": "Online",
+    "dates": "Dec 23, 2026 \u00b7 11:00 AM",
+    "sort_date": "2026-12-23 11:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Texas Information Technology Meetup Group",
     "curated": false
   },
   {
