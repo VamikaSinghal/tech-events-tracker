@@ -1,71 +1,6 @@
 [
   {
     "source": "Meetup",
-    "title": "Womxn In Tech: Vision Boards & Holiday Party!",
-    "url": "https://www.meetup.com/womandevelopers/events/317727762/",
-    "location": "Chicago, IL",
-    "dates": "Dec 18, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-18 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago Women Developers",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Meta Mafia Demo Day #1 \u2014 Bay Area",
-    "url": "https://lu.ma/w8kexkid",
-    "location": "Palo Alto, CA",
-    "dates": "Dec 18, 2026 \u00b7 4:00 PM",
-    "sort_date": "2026-12-19 00:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Metamafia",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Founders Gingerbread Competition",
-    "url": "https://lu.ma/rpiji4aq",
-    "location": "San Francisco, CA",
-    "dates": "Dec 18, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-19 02:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Shor Community",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Models of One: A Post-NeurIPS Mixer for Personalization AI Folks",
-    "url": "https://lu.ma/noi3gm5n",
-    "location": "San Mateo, CA",
-    "dates": "Dec 18, 2026 \u00b7 7:30 PM",
-    "sort_date": "2026-12-19 03:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Personal",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "IVGDA Chicago - Game Developers' Winter Hangout",
-    "url": "https://www.meetup.com/indie-game-developers-association/events/317843044/",
-    "location": "Chicago, IL",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Indie Video Game Developers Association",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
     "title": "Let's talk AI",
     "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
     "location": "Online",
@@ -104,6 +39,45 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "AI for Developers at the Turn of the Year",
+    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773740/",
+    "location": "Online",
+    "dates": "Dec 26, 2026 \u00b7 10:30 AM",
+    "sort_date": "2026-12-26 10:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The Ubuntu TechHive North America",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "The Daily Task List AI Can Take Off Your Plate [ONLINE]",
+    "url": "https://www.meetup.com/palo-alto-ai-business-vibes/events/317811743/",
+    "location": "Online",
+    "dates": "Dec 28, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-28 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Palo Alto AI Business Vibes",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Introducing Kobo: A Modern, AI-Conscious Programming Language",
+    "url": "https://www.meetup.com/technology-ai/events/317770475/",
+    "location": "Online",
+    "dates": "Dec 28, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-28 15:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "technology.ai",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "tinker nights \u27e1 hardware hacking & playful experimentation",
     "url": "https://lu.ma/2fuw2vph",
@@ -117,16 +91,16 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Beyond the Prompt: Harness and Loop Engineering for Coding Agents",
-    "url": "https://www.meetup.com/chicago-tech-exchange/events/317387941/",
-    "location": "Chicago, IL",
-    "dates": "Jan 07, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-07 18:00:00",
+    "source": "Luma",
+    "title": "Retro Gaming with Voice AI: Build your own interactive fiction game",
+    "url": "https://lu.ma/r2wpqpe0",
+    "location": "San Francisco, CA",
+    "dates": "Jan 06, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-07 02:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Chicago Tech Exchange",
+    "organization": "dana",
     "curated": false
   },
   {
@@ -153,6 +127,19 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "The AI Digital Health Stack @ JPM: Hosted by Mito, Asteroid, Knowtex & Junction",
+    "url": "https://lu.ma/jpmhealth2027",
+    "location": "San Francisco, CA",
+    "dates": "Jan 11, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-12 01:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Mito Health Events",
     "curated": false
   },
   {
@@ -196,6 +183,19 @@
     "themes": [],
     "prize": "",
     "organization": "OpenStages",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "AI x Fashion Coffee Club | Azzedine Ala\u00efa: Sculpting Fashion",
+    "url": "https://lu.ma/87zezroa",
+    "location": "San Francisco, CA",
+    "dates": "Jan 16, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-01-16 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Personal",
     "curated": false
   },
   {
