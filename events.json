@@ -1,41 +1,15 @@
 [
   {
-    "source": "Luma",
-    "title": "Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics",
-    "url": "https://lu.ma/mission-915y",
-    "location": "San Francisco, CA",
-    "dates": "Dec 21, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-22 02:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Mission Robotics",
-    "curated": false
-  },
-  {
     "source": "Meetup",
-    "title": "AI COMMUNITY NIGHT - Tuesdays @7pm (FREE|Remote) - a group-led event",
-    "url": "https://www.meetup.com/ai-growth-circle/events/317016394/",
+    "title": "AI Book Club: An Illustrated Guide to AI Agents",
+    "url": "https://www.meetup.com/ai-builders-and-learners-sf/events/316685067/",
     "location": "Online",
-    "dates": "Dec 29, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-29 19:00:00",
+    "dates": "Dec 22, 2026 \u00b7 1:00 PM",
+    "sort_date": "2026-12-22 13:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Growth Circle",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI Face Recognition with Python",
-    "url": "https://www.meetup.com/eli-the-computer-guy/events/317887045/",
-    "location": "Online",
-    "dates": "Dec 30, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-30 15:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Eli the Computer Guy",
+    "organization": "AI Builders and Learners SF",
     "curated": false
   },
   {
@@ -179,6 +153,19 @@
     "themes": [],
     "prize": "",
     "organization": "VisibleBuilders",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "ML Suds & Science: Who\u2019s Running the Lab?",
+    "url": "https://lu.ma/pebblebed-f5zb",
+    "location": "San Francisco, CA",
+    "dates": "Jan 13, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-14 03:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Pebblebed Events",
     "curated": false
   },
   {
