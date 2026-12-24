@@ -1,54 +1,28 @@
 [
   {
     "source": "Meetup",
-    "title": "Film It Once, Post It Everywhere: AI Video Repurposing [ONLINE]",
-    "url": "https://www.meetup.com/atlanta-vibe-business-owners-marketers/events/317849687/",
+    "title": "AI for Developers at the Turn of the Year",
+    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773740/",
     "location": "Online",
-    "dates": "Dec 23, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-23 15:00:00",
+    "dates": "Dec 26, 2026 \u00b7 10:30 AM",
+    "sort_date": "2026-12-26 10:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Atlanta AI for Small Business Lab",
+    "organization": "The Ubuntu TechHive North America",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "Reels for Your Business Without Learning Editing Software [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317849681/",
+    "title": "Introducing Kobo: A Modern, AI-Conscious Programming Language",
+    "url": "https://www.meetup.com/technology-ai/events/317770475/",
     "location": "Online",
-    "dates": "Dec 23, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-23 15:00:00",
+    "dates": "Dec 28, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-28 15:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The AI Briefing Room",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "How to get your Agentic AI on!",
-    "url": "https://www.meetup.com/it-pro-ai-hump/events/316871278/",
-    "location": "Online",
-    "dates": "Dec 23, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-23 19:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Getting over the AI Hump",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Start 2027 Posting Video Every Week, Edited with AI [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317849762/",
-    "location": "Online",
-    "dates": "Dec 30, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-30 15:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The AI Briefing Room",
+    "organization": "technology.ai",
     "curated": false
   },
   {
@@ -88,19 +62,6 @@
     "themes": [],
     "prize": "",
     "organization": "Emergent",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Software Factories: Who Still Writes the Code? (Drinks & Debate #2)",
-    "url": "https://lu.ma/1cq2y6h6",
-    "location": "San Francisco, CA",
-    "dates": "Jan 08, 2027 \u00b7 5:00 PM",
-    "sort_date": "2027-01-09 01:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Personal",
     "curated": false
   },
   {
@@ -248,6 +209,19 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "DSM AI Group Monthly Meeting (Speaker TBD)",
+    "url": "https://www.meetup.com/des-moines-artificial-intelligence-group/events/317469033/",
+    "location": "Des Moines, IA",
+    "dates": "Jan 19, 2027 \u00b7 5:30 PM",
+    "sort_date": "2027-01-19 17:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Des Moines Artificial Intelligence Group",
     "curated": false
   },
   {
