@@ -1,28 +1,28 @@
 [
   {
-    "source": "Meetup",
-    "title": "AI for Developers at the Turn of the Year",
-    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773740/",
-    "location": "Online",
-    "dates": "Dec 26, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-26 10:30:00",
+    "source": "Luma",
+    "title": "Founders Running Club: SF",
+    "url": "https://lu.ma/founders-lnkl",
+    "location": "San Francisco, CA",
+    "dates": "Dec 26, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-26 17:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The Ubuntu TechHive North America",
+    "organization": "Founders Running Club",
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Introducing Kobo: A Modern, AI-Conscious Programming Language",
-    "url": "https://www.meetup.com/technology-ai/events/317770475/",
-    "location": "Online",
-    "dates": "Dec 28, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-28 15:00:00",
+    "source": "Luma",
+    "title": "Weekly New Founders Meetup: Welcome to SF",
+    "url": "https://lu.ma/r4hbu5va",
+    "location": "San Francisco, CA",
+    "dates": "Dec 26, 2026 \u00b7 11:00 AM",
+    "sort_date": "2026-12-26 19:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "technology.ai",
+    "organization": "Deep Thinker's Club SF",
     "curated": false
   },
   {
@@ -36,6 +36,45 @@
     "themes": [],
     "prize": "",
     "organization": "the MADE (museum of art and digital entertainment)",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Founders Night: Build the MVP",
+    "url": "https://www.meetup.com/shipai/events/317432282/",
+    "location": "Phoenix, AZ",
+    "dates": "Jan 05, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-05 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Ship AI",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Build Your First AI Agent - A Hands-On, No-Code Introduction",
+    "url": "https://www.meetup.com/ac-dfw/events/317671921/",
+    "location": "Online",
+    "dates": "Jan 06, 2027 \u00b7 11:00 AM",
+    "sort_date": "2027-01-06 11:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Analytics.Club Dallas",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "AI Exchange Tech Talk: Durable Agentic Workflows",
+    "url": "https://www.meetup.com/shipai/events/317559683/",
+    "location": "Phoenix, AZ",
+    "dates": "Jan 06, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-06 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Ship AI",
     "curated": false
   },
   {
@@ -78,6 +117,19 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "Tacos+Tech",
+    "url": "https://www.meetup.com/protectphx/events/317897443/",
+    "location": "Tempe, AZ",
+    "dates": "Jan 11, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-11 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "PROTECTPHX",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Springboard Longevity Demo Day",
     "url": "https://lu.ma/vqh4jj6p",
@@ -101,6 +153,19 @@
     "themes": [],
     "prize": "",
     "organization": "Mito Health Events",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Founders Night: The Front Door",
+    "url": "https://www.meetup.com/shipai/events/317558886/",
+    "location": "Phoenix, AZ",
+    "dates": "Jan 12, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-12 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Ship AI",
     "curated": false
   },
   {
@@ -212,19 +277,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "DSM AI Group Monthly Meeting (Speaker TBD)",
-    "url": "https://www.meetup.com/des-moines-artificial-intelligence-group/events/317469033/",
-    "location": "Des Moines, IA",
-    "dates": "Jan 19, 2027 \u00b7 5:30 PM",
-    "sort_date": "2027-01-19 17:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Des Moines Artificial Intelligence Group",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "Harpreet Arora (Head of AI Infrastructure, Vercel) on open weight models in the enterprise",
     "url": "https://lu.ma/baseten-97ef",
@@ -235,6 +287,32 @@
     "themes": [],
     "prize": "",
     "organization": "Baseten Events",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "AI Exchange Tech Talk: Zero-Trust AI Infrastructure",
+    "url": "https://www.meetup.com/shipai/events/317559690/",
+    "location": "Phoenix, AZ",
+    "dates": "Jan 20, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-20 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Ship AI",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Cloning Yourself: How to Build, Run, and Scale an AI Digital Twin",
+    "url": "https://www.meetup.com/azemergingtech/events/317121658/",
+    "location": "Scottsdale, AZ",
+    "dates": "Jan 21, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-21 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Arizona AI & Emerging Technology",
     "curated": false
   },
   {
