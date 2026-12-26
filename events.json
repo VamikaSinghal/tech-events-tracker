@@ -1,19 +1,6 @@
 [
   {
     "source": "Luma",
-    "title": "Founders Running Club: SF",
-    "url": "https://lu.ma/founders-lnkl",
-    "location": "San Francisco, CA",
-    "dates": "Dec 26, 2026 \u00b7 9:30 AM",
-    "sort_date": "2026-12-26 17:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Founders Running Club",
-    "curated": false
-  },
-  {
-    "source": "Luma",
     "title": "Weekly New Founders Meetup: Welcome to SF",
     "url": "https://lu.ma/r4hbu5va",
     "location": "San Francisco, CA",
@@ -23,6 +10,32 @@
     "themes": [],
     "prize": "",
     "organization": "Deep Thinker's Club SF",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Take Fridays Back: A Time-Saving AI Session for Owners [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707400/",
+    "location": "Online",
+    "dates": "Dec 28, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-28 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Briefing Room",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Start 2027 Posting Video Every Week, Edited with AI [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317849762/",
+    "location": "Online",
+    "dates": "Dec 30, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-30 15:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Briefing Room",
     "curated": false
   },
   {
@@ -40,41 +53,28 @@
   },
   {
     "source": "Meetup",
-    "title": "Founders Night: Build the MVP",
-    "url": "https://www.meetup.com/shipai/events/317432282/",
-    "location": "Phoenix, AZ",
-    "dates": "Jan 05, 2027 \u00b7 5:00 PM",
-    "sort_date": "2027-01-05 17:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Ship AI",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Build Your First AI Agent - A Hands-On, No-Code Introduction",
-    "url": "https://www.meetup.com/ac-dfw/events/317671921/",
+    "title": "WELCOME BACK 2027 EVENT | AI GROWTH CIRCLE | FREE/REMOTE",
+    "url": "https://www.meetup.com/ai-growth-circle/events/317539613/",
     "location": "Online",
-    "dates": "Jan 06, 2027 \u00b7 11:00 AM",
-    "sort_date": "2027-01-06 11:00:00",
+    "dates": "Jan 05, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-05 19:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Analytics.Club Dallas",
+    "organization": "AI Growth Circle",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "AI Exchange Tech Talk: Durable Agentic Workflows",
-    "url": "https://www.meetup.com/shipai/events/317559683/",
-    "location": "Phoenix, AZ",
-    "dates": "Jan 06, 2027 \u00b7 5:00 PM",
-    "sort_date": "2027-01-06 17:00:00",
+    "title": "What Happens When AI Can Do Most of Our Jobs?",
+    "url": "https://www.meetup.com/ai-for-a-better-world-postpossible/events/317547289/",
+    "location": "Online",
+    "dates": "Jan 05, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-05 19:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Ship AI",
+    "organization": "AI For A Better World - PostPossible",
     "curated": false
   },
   {
@@ -104,6 +104,19 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "AI for Developers: Productivity, Building, and Dev Setup",
+    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773752/",
+    "location": "Online",
+    "dates": "Jan 09, 2027 \u00b7 10:30 AM",
+    "sort_date": "2027-01-09 10:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The Ubuntu TechHive North America",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Mission Control Hackathon",
     "url": "https://lu.ma/z93jj7oa",
@@ -114,19 +127,6 @@
     "themes": [],
     "prize": "",
     "organization": "Spacefast",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Tacos+Tech",
-    "url": "https://www.meetup.com/protectphx/events/317897443/",
-    "location": "Tempe, AZ",
-    "dates": "Jan 11, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-11 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "PROTECTPHX",
     "curated": false
   },
   {
@@ -153,19 +153,6 @@
     "themes": [],
     "prize": "",
     "organization": "Mito Health Events",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Founders Night: The Front Door",
-    "url": "https://www.meetup.com/shipai/events/317558886/",
-    "location": "Phoenix, AZ",
-    "dates": "Jan 12, 2027 \u00b7 5:00 PM",
-    "sort_date": "2027-01-12 17:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Ship AI",
     "curated": false
   },
   {
@@ -265,6 +252,19 @@
   },
   {
     "source": "Luma",
+    "title": "Physical AI Investment Summit 2027",
+    "url": "https://lu.ma/sesepais2027",
+    "location": "Sunnyvale, CA",
+    "dates": "Jan 16, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-01-16 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Physical AI Investment Summit",
+    "curated": false
+  },
+  {
+    "source": "Luma",
     "title": "AI x Fashion Coffee Club | Azzedine Ala\u00efa: Sculpting Fashion",
     "url": "https://lu.ma/87zezroa",
     "location": "San Francisco, CA",
@@ -287,32 +287,6 @@
     "themes": [],
     "prize": "",
     "organization": "Baseten Events",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI Exchange Tech Talk: Zero-Trust AI Infrastructure",
-    "url": "https://www.meetup.com/shipai/events/317559690/",
-    "location": "Phoenix, AZ",
-    "dates": "Jan 20, 2027 \u00b7 5:00 PM",
-    "sort_date": "2027-01-20 17:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Ship AI",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Cloning Yourself: How to Build, Run, and Scale an AI Digital Twin",
-    "url": "https://www.meetup.com/azemergingtech/events/317121658/",
-    "location": "Scottsdale, AZ",
-    "dates": "Jan 21, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-21 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Arizona AI & Emerging Technology",
     "curated": false
   },
   {
