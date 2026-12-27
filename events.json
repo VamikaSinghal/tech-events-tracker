@@ -1,41 +1,54 @@
 [
   {
-    "source": "Luma",
-    "title": "Weekly New Founders Meetup: Welcome to SF",
-    "url": "https://lu.ma/r4hbu5va",
+    "source": "Meetup",
+    "title": "All things software infrastructure",
+    "url": "https://www.meetup.com/noisebridge/events/317735144/",
     "location": "San Francisco, CA",
-    "dates": "Dec 26, 2026 \u00b7 11:00 AM",
-    "sort_date": "2026-12-26 19:00:00",
+    "dates": "Dec 28, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-28 19:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Deep Thinker's Club SF",
+    "organization": "Noisebridge Hackerspace",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "Take Fridays Back: A Time-Saving AI Session for Owners [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707400/",
+    "title": "San Diego Tech Coffee Online",
+    "url": "https://www.meetup.com/sandiego-tech-coffee/events/317762596/",
     "location": "Online",
-    "dates": "Dec 28, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-12-28 12:00:00",
+    "dates": "Dec 29, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-29 09:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The AI Briefing Room",
+    "organization": "San Diego Tech Coffee",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "Start 2027 Posting Video Every Week, Edited with AI [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317849762/",
+    "title": "Coding Club",
+    "url": "https://www.meetup.com/westside-coding-club/events/317770281/",
     "location": "Online",
-    "dates": "Dec 30, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-30 15:00:00",
+    "dates": "Dec 29, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-29 18:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The AI Briefing Room",
+    "organization": "Westside Coding Club",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Founders Running Club :: Easy 5-10km Run + Talks",
+    "url": "https://www.meetup.com/founders-running-club/events/317785289/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 02, 2027 \u00b7 9:30 AM",
+    "sort_date": "2027-01-02 09:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Founders Running Club :: San Francisco",
     "curated": false
   },
   {
@@ -49,32 +62,6 @@
     "themes": [],
     "prize": "",
     "organization": "the MADE (museum of art and digital entertainment)",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "WELCOME BACK 2027 EVENT | AI GROWTH CIRCLE | FREE/REMOTE",
-    "url": "https://www.meetup.com/ai-growth-circle/events/317539613/",
-    "location": "Online",
-    "dates": "Jan 05, 2027 \u00b7 7:00 PM",
-    "sort_date": "2027-01-05 19:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Growth Circle",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "What Happens When AI Can Do Most of Our Jobs?",
-    "url": "https://www.meetup.com/ai-for-a-better-world-postpossible/events/317547289/",
-    "location": "Online",
-    "dates": "Jan 05, 2027 \u00b7 7:00 PM",
-    "sort_date": "2027-01-05 19:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI For A Better World - PostPossible",
     "curated": false
   },
   {
@@ -105,15 +92,15 @@
   },
   {
     "source": "Meetup",
-    "title": "AI for Developers: Productivity, Building, and Dev Setup",
-    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773752/",
+    "title": "Tech Talk: Building for the Web in the Age of AI with Raymond Camden",
+    "url": "https://www.meetup.com/techacademy/events/317694297/",
     "location": "Online",
-    "dates": "Jan 09, 2027 \u00b7 10:30 AM",
-    "sort_date": "2027-01-09 10:30:00",
+    "dates": "Jan 08, 2027 \u00b7 1:00 PM",
+    "sort_date": "2027-01-08 13:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The Ubuntu TechHive North America",
+    "organization": "The Tech Academy",
     "curated": false
   },
   {
@@ -156,6 +143,19 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "Irrigation & Climate Resilience in Africa",
+    "url": "https://www.meetup.com/climatelink-sanfrancisco/events/317795406/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 12, 2027 \u00b7 5:00 PM",
+    "sort_date": "2027-01-12 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "ClimateLink",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Longitude Labs AI \u00d7 Drug Discovery Happy Hour",
     "url": "https://lu.ma/4acfxl8l",
@@ -166,6 +166,19 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "Multiplayer AI for Healthcare | JPM 2027",
+    "url": "https://lu.ma/promptql-multiplayer-healthcare",
+    "location": "San Francisco, CA",
+    "dates": "Jan 12, 2027 \u00b7 5:30 PM",
+    "sort_date": "2027-01-13 01:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "PromptQL Events",
     "curated": false
   },
   {
@@ -191,7 +204,7 @@
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "VisibleBuilders",
+    "organization": "Visible Builders",
     "curated": false
   },
   {
@@ -205,6 +218,19 @@
     "themes": [],
     "prize": "",
     "organization": "Pebblebed Events",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Stripe Developer Meetup (Downtown) San Francisco January 2027",
+    "url": "https://www.meetup.com/stripe-san-francisco/events/317499595/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 14, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-14 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Stripe San Francisco",
     "curated": false
   },
   {
@@ -287,6 +313,19 @@
     "themes": [],
     "prize": "",
     "organization": "Baseten Events",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "SF Hackers/Founders @ Local Edition",
+    "url": "https://www.meetup.com/hackers-and-founders/events/317494248/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 21, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-21 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Hackers/Founders",
     "curated": false
   },
   {
