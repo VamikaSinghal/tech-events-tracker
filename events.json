@@ -39,19 +39,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Beyond the Prompt: Harness and Loop Engineering for Coding Agents",
-    "url": "https://www.meetup.com/chicago-tech-exchange/events/317387941/",
-    "location": "Chicago, IL",
-    "dates": "Jan 07, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-07 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago Tech Exchange",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "DIY Bracelet & Stress Ball Night for Women in AI",
     "url": "https://lu.ma/emergent-3009",
@@ -62,19 +49,6 @@
     "themes": [],
     "prize": "",
     "organization": "Emergent",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI for Developers: Productivity, Building, and Dev Setup",
-    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773752/",
-    "location": "Online",
-    "dates": "Jan 09, 2027 \u00b7 10:30 AM",
-    "sort_date": "2027-01-09 10:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The Ubuntu TechHive North America",
     "curated": false
   },
   {
@@ -118,6 +92,19 @@
   },
   {
     "source": "Luma",
+    "title": "YC for Rare at JPM: Founder Showcase with Boom Capital and Global Genes",
+    "url": "https://lu.ma/gl8391ww",
+    "location": "San Francisco, CA",
+    "dates": "Jan 12, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-01-12 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Boom House by Boom Capital",
+    "curated": false
+  },
+  {
+    "source": "Luma",
     "title": "Longitude Labs AI \u00d7 Drug Discovery Happy Hour",
     "url": "https://lu.ma/4acfxl8l",
     "location": "San Francisco, CA",
@@ -140,6 +127,19 @@
     "themes": [],
     "prize": "",
     "organization": "PromptQL Events",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Execution Intelligence: The AI Layer for Agile Foresight, Speed, and Proven ROI",
+    "url": "https://www.meetup.com/scrum-masters-of-the-universe/events/317696312/",
+    "location": "Online",
+    "dates": "Jan 13, 2027 \u00b7 12:00 PM",
+    "sort_date": "2027-01-13 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Scrum Masters of the Universe",
     "curated": false
   },
   {
@@ -225,19 +225,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "Build Your Tech Portfolio: Create & Publish Your First Project - Ticket Required",
-    "url": "https://www.meetup.com/womxn-ai-innovation/events/317948511/",
-    "location": "Chicago, IL",
-    "dates": "Jan 16, 2027 \u00b7 12:00 PM",
-    "sort_date": "2027-01-16 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Womxn Built: Innovators in Tech & AI",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "Physical AI Investment Summit 2027",
     "url": "https://lu.ma/sesepais2027",
@@ -261,6 +248,19 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "DSM AI Group Monthly Meeting (Speaker TBD)",
+    "url": "https://www.meetup.com/des-moines-artificial-intelligence-group/events/317469033/",
+    "location": "Des Moines, IA",
+    "dates": "Jan 19, 2027 \u00b7 5:30 PM",
+    "sort_date": "2027-01-19 17:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Des Moines Artificial Intelligence Group",
     "curated": false
   },
   {
@@ -291,41 +291,15 @@
   },
   {
     "source": "Meetup",
-    "title": "Chicago AI Collective: AI Strategy & Happy Hour",
-    "url": "https://www.meetup.com/chicago-networking-ai-strategy-for-business-leaders/events/317136762/",
-    "location": "Chicago, IL",
-    "dates": "Jan 21, 2027 \u00b7 5:30 PM",
-    "sort_date": "2027-01-21 17:30:00",
+    "title": "Using AI Evals to Iterate on Your AI System",
+    "url": "https://www.meetup.com/devopsdsm/events/317992716/",
+    "location": "Urbandale, IA",
+    "dates": "Jan 27, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-27 18:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Chicago AI Collective for Business Strategy & Human Connect",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Using Secure AI Agents: Security & Privacy in the AI Age - Ticket Required",
-    "url": "https://www.meetup.com/womxn-ai-innovation/events/317948655/",
-    "location": "Chicago, IL",
-    "dates": "Jan 23, 2027 \u00b7 12:00 PM",
-    "sort_date": "2027-01-23 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Womxn Built: Innovators in Tech & AI",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Chicago Tech Mixer 2027",
-    "url": "https://www.meetup.com/chicagomixer/events/316420441/",
-    "location": "Chicago, IL",
-    "dates": "Jan 28, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-28 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago Startup and Tech Mixer",
+    "organization": "DevOpsDSM",
     "curated": false
   },
   {
